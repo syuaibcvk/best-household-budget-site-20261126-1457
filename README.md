@@ -1,8 +1,8 @@
 # Hearthledger — Household Budget
 
-![make.fun entry](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)
-![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/syuaibcvk/best-household-budget-site-20261126-1457/rank.svg)
-![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/syuaibcvk/best-household-budget-site-20261126-1457/reward.svg)
+[![make.fun](https://make.fun/badge/best-household-budget-site-20261126-1457.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
+[![rank](https://make.fun/badge/best-household-budget-site-20261126-1457/syuaibcvk/best-household-budget-site-20261126-1457/rank.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457/leaderboard)
+[![reward](https://make.fun/badge/best-household-budget-site-20261126-1457/syuaibcvk/best-household-budget-site-20261126-1457/reward.svg)](https://make.fun/bounty/best-household-budget-site-20261126-1457)
 
 A household budget site that runs entirely in the browser: plan category
 envelopes with a 50/30/20 split, record every money movement in a ledger,
