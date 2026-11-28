@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearthledger — Household Budget</title>
+<meta name="description" content="A household budget you can keep: plan envelopes, track spending, watch bills, and grow savings goals.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="30" height="30"><path d="M16 3 29 14h-3v13H19v-8h-6v8H6V14H3Z" fill="currentColor"/><circle cx="16" cy="23" r="2.2" fill="#f4b942"/></svg></span>
+    <span class="brand-text">Hearthledger<small>Household budget</small></span>
+  </a>
+  <nav class="main-nav" aria-label="Budget sections">
+    <a href="#/" data-route="dashboard">Dashboard</a>
+    <a href="#/budget" data-route="budget">Budget</a>
+    <a href="#/ledger" data-route="ledger">Ledger</a>
+    <a href="#/bills" data-route="bills">Bills</a>
+    <a href="#/goals" data-route="goals">Goals</a>
+    <a href="#/reports" data-route="reports">Reports</a>
+    <a href="#/guide" data-route="guide">Guide</a>
+  </nav>
+</header>
+<main id="app" class="page"></main>
+<footer class="site-footer">
+  <p>Hearthledger keeps your budget on this device — no account, no bank link. Figures update as you add, edit, and tick things off.</p>
+  <button type="button" class="btn btn-ghost" data-action="reset-demo">Reset demo household</button>
+</footer>
+</body>
+</html>
